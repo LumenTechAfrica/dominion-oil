@@ -43,7 +43,7 @@ export default function Home() {
               Integrated Oilfield & Energy Support Services
             </h1>
             <p className="mt-6 max-w-3xl text-lg leading-8 text-steel md:text-xl">
-              Supporting Nigeria's energy sector with AGO importation, HSE solutions, employee management,
+              Supporting Nigeria&apos;s energy sector with AGO importation, HSE solutions, employee management,
               ICT services, and petroleum support operations.
             </p>
             <div className="mt-9 flex flex-col gap-4 sm:flex-row">
